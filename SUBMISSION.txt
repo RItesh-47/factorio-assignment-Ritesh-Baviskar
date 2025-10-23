@@ -1,0 +1,11 @@
+Name : Ritesh Baviskar
+
+Email : 
+1. Personal : riteshbaviskar47@gmail.com
+2. Institute email : baviskars22@iitk.ac.in
+
+macOS : Sequoia 15.5
+Memory : 16GB
+
+Python version : Python 3.13.7
+Solver library used : from scipy.optimize import linprog
